@@ -39,6 +39,7 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: read
+      packages: write
     env:
       IMAGE_NAME: ghcr.io/kyky13378/devops-ci-app
     steps:

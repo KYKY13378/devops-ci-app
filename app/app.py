@@ -9,7 +9,7 @@ def create_app():
 
     @application.get("/health")
     def health():
-        """Проверить жизнеспособность."""
+        """Вернуть результат проверки жизнеспособности."""
         return jsonify(status="ok")
 
     @application.get("/")

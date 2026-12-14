@@ -1,5 +1,5 @@
 FROM python:3.12-slim
-LABEL org.opencontainers.image.source="https://github.com/KYKY13378/devops-ci-app"
+LABEL org.opencontainers.image.source="https://github.com/kyky13378/devops-ci-app"
 RUN useradd --system --no-create-home app
 WORKDIR /app
 COPY app/requirements.txt ./requirements.txt

@@ -15,7 +15,7 @@ def create_app():
     @application.get("/")
     def index():
         """Вернуть информацию о сервисе."""
-        return jsonify(service="devops-ci-app", version="1.0.0", status="running")
+        return jsonify(service="devops-ci-app", version="1.1.0-kim", status="running")
 
     return application
 

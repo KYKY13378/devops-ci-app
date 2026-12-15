@@ -1,0 +1,6 @@
+---
+app_image: ghcr.io/kyky13378/devops-ci-app
+app_tag: "565bc27d7f3f91d40b0bacda2fc6b9fcc5c04f0e"
+app_container_name: devops-ci-app
+app_host_port: 5000
+app_internal_port: 5000
